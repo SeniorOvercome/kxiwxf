@@ -1,0 +1,8 @@
+{
+  "name": "retailedge",
+  "private": true,
+  "engines": {
+    "node": ">=20"
+  },
+  "packageManager": "pnpm@12.25.1"
+}
